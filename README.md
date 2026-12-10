@@ -77,3 +77,12 @@ irm https://download.uipath.com/uipath-cli/install.ps1 | iex
 #### uipath-test	  -  Preview
 #### uipath-troubleshoot	  -  Stable
 #### uipath-vertical-solutions	  -  Preview
+
+## Sample Prompt
+I have provoded 2 files for your reference. @\Data\Input\Sample.xlsx & @\Data\Input\Sample.xml. 
+Your task is to read the @\Data\Input\Sample.xlsx file and convert it to an xml file. 
+Use the @\Data\Input\Sample.xml file as the reference for the structure of the xml file. 
+Keep the structure as it is, when you create the output file.
+Do not look for any previous skills but do entirely from scratch.
+Develop using uipath development best practises.
+You can use coded workflow for the data processing and file creation whereever possible.
